@@ -11,7 +11,7 @@ Tencent Hunyuan, Tencent | HKUST (Guangzhou)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
 
-**[Paper](https://arxiv.org/abs/2602.13218) | [Code](https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic)**
+**[ICML 2026 paper](https://proceedings.mlr.press/v306/liu26ew.html) | [arXiv](https://arxiv.org/abs/2602.13218) | [Code](https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic)**
 
 </div>
 
@@ -165,13 +165,16 @@ Typical outputs include:
 ## Citation
 
 ```bibtex
-@article{liu2026sslogic,
-  title   = {Scaling the Scaling Logic: Agentic Meta-Synthesis of Logic Reasoning},
-  author  = {Bowen Liu and Zhi Wu and Runquan Xie and Zhanhui Kang and Jia Li},
-  journal = {arXiv preprint arXiv:2602.13218},
-  year    = {2026},
-  doi     = {10.48550/arXiv.2602.13218},
-  url     = {https://arxiv.org/abs/2602.13218}
+@inproceedings{liu2026sslogic,
+  title     = {Scaling the Scaling Logic: Agentic Meta-Synthesis of Logic Reasoning},
+  author    = {Liu, Bowen and Wu, Zhi and Xie, Runquan and Kang, Zhanhui and Li, Jia},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {79098--79139},
+  publisher = {PMLR},
+  year      = {2026},
+  url       = {https://proceedings.mlr.press/v306/liu26ew.html}
 }
 ```
 
